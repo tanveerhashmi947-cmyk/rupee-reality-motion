@@ -1,0 +1,7 @@
+[
+  {"end": 5.3, "line": "Kal tak yahaan sirf ek patli si daraar thi.", "subject": "river bank", "action": "crack spreads", "framing": "macro side view", "transition": "follow a grain of sand"},
+  {"end": 12.8, "safe": false, "line": "Phir raat bhar baarish hui aur...", "subject": "raindrop", "action": "loosens soil", "framing": "soil cross section", "transition": "water fills a fissure"},
+  {"end": 18.7, "line": "Subah tak raasta beh gaya.", "subject": "footpath", "action": "crumbles", "framing": "wide overhead", "transition": "current carries a sandal"},
+  {"end": 31.2, "safe": false, "line": "Ab school saamne dikh raha hai, lekin wahan jaane ke liye...", "subject": "school", "action": "appears beyond the gap", "framing": "child eye level", "transition": "follow a sideways glance"},
+  {"end": 41.3, "line": "Poora gaon ghoomna padta hai.", "subject": "muddy footprints", "action": "trace the detour", "framing": "ascending tracking shot", "transition": "settle on the school steps"}
+]
